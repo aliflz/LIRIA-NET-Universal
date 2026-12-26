@@ -11,15 +11,15 @@
 
 <p align="center">
   <strong>Simplicidad por fuera. Ingeniería por dentro.</strong><br/>
-  <code>v1.0.0-beta.2.1</code> · Community Beta (Pre-release) · Windows 10 / 11 (x64) · Gratuito · Cero telemetría
+  <code>v1.0.0-beta.2.2</code> · Community Pre-Release (Experimental Administration) · Windows 10 / 11 (x64) · Gratuito · Cero telemetría
 </p>
 
 <p align="center">
-  <a href="https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.1/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_1_Setup_x64.exe"><strong>⬇ Descargar Windows Installer (.exe)</strong></a>
+  <a href="https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.2/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_2_Setup_x64.exe"><strong>⬇ Descargar Windows Installer (.exe)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.1/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_1_Portable_x64.zip"><strong>⬇ Descargar Windows Portable (.zip)</strong></a>
+  <a href="https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.2/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_2_Portable_x64.zip"><strong>⬇ Descargar Windows Portable (.zip)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/aliflz/LIRIA-NET-Universal/releases/tag/v1.0.0-beta.2.1">Notas de la Release</a>
+  <a href="https://github.com/aliflz/LIRIA-NET-Universal/releases/tag/v1.0.0-beta.2.2">Notas de la Release</a>
   &nbsp;·&nbsp;
   <a href="README_EN.md">English Version</a>
 </p>
@@ -54,8 +54,8 @@ Funciona de forma independiente al fabricante del router o al operador de Intern
 - **SpeedTest Intelligence:** descubrimiento dinámico de servidores reales, selección automática o manual, favoritos, historial SQLite local, comparador A/B y velocímetro dinámico (`100–10000 Mbps`).
 - **Gaming Intelligence:** evaluación objetiva de estabilidad de conexión para 16 títulos populares separando primer salto local frente a ruta externa.
 - **Mi Red y Topología Interactiva:** mapa dinámico `Internet → Gateway → Interfaz → PC` e inventario combinado de vecinos y clientes activos.
-- **Modo Protegido y Modo Administrador en 4 Capas:** inicio siempre en *Modo Protegido*; activación voluntaria de *Modo Administrador* con separación estricta frente a elevación Windows UAC y sesión del router.
-- **LIRIA Recovery Center:** copias de respaldo transaccionales en disco (SQLite WAL + espejo JSON atómico) con detección de conflictos externos y restauración offline.
+- **Modo Protegido y Modo Administrador en 4 Capas:** inicio siempre en *Modo Protegido*; activación voluntaria de *Modo Administrador* con separación estricta frente a elevación Windows UAC bajo demanda y sesión del router.
+- **Optimización Real Validada (Beta 2.2) y LIRIA Recovery Center:** cambio y restauración DNS IPv4 de Windows mediante UAC + 3 escrituras experimentales validadas físicamente para `ASKEY RTF8225VW` (*DNS Relay*, *Canal/Ancho Wi-Fi 2.4 GHz* y *DNS Pool DHCP #0 LAN* protegiendo `TEF_IPTV`), con respaldos persistentes automáticos (SQLite WAL + espejo JSON atómico) antes de cada cambio y restauración offline.
 
 <p align="center">
   <img src="assets/demos/speedtest.gif" alt="Intelligent SpeedTest" width="48%" />
@@ -73,14 +73,14 @@ No necesitas instalar Python, fuentes ni herramientas técnicas. Elige la opció
 
 | Opción | Archivo | Recomendado para |
 |---|---|---|
-| **Windows Installer** | [`LIRIA_NET_UNIVERSAL_V1_0_BETA_2_1_Setup_x64.exe`](https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.1/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_1_Setup_x64.exe) | Instalación tradicional con accesos directos en Menú Inicio y desinstalador limpio (usuario estándar, sin tocar tu red). |
-| **Windows Portable** | [`LIRIA_NET_UNIVERSAL_V1_0_BETA_2_1_Portable_x64.zip`](https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.1/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_1_Portable_x64.zip) | Descomprimir y ejecutar `LiriaNetUniversal.exe` directamente sin instalar. |
+| **Windows Installer** | [`LIRIA_NET_UNIVERSAL_V1_0_BETA_2_2_Setup_x64.exe`](https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.2/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_2_Setup_x64.exe) | Instalación tradicional con accesos directos en Menú Inicio y desinstalador limpio (usuario estándar, sin tocar tu red). |
+| **Windows Portable** | [`LIRIA_NET_UNIVERSAL_V1_0_BETA_2_2_Portable_x64.zip`](https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.2/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_2_Portable_x64.zip) | Descomprimir y ejecutar `LiriaNetUniversal.exe` directamente sin instalar. |
 
 ### Verificación de integridad y aviso sobre Windows SmartScreen
-- Esta primera **Community Beta** se distribuye **sin certificado comercial Authenticode**, por lo que Windows SmartScreen puede mostrar el aviso *"Editor desconocido"*.
-- Nunca recomendamos desactivar Windows Defender ni SmartScreen. Puedes comprobar la integridad exacta de tu descarga comparando el `SHA-256` oficial publicado en [`SHA256SUMS.txt`](https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.1/SHA256SUMS.txt):
+- Esta versión **Community Beta (Pre-release)** se distribuye **sin certificado comercial Authenticode**, por lo que Windows SmartScreen puede mostrar el aviso *"Editor desconocido"*.
+- Nunca recomendamos desactivar Windows Defender ni SmartScreen. Puedes comprobar la integridad exacta de tu descarga comparando el `SHA-256` oficial publicado en [`SHA256SUMS.txt`](https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.2/SHA256SUMS.txt):
   ```powershell
-  Get-FileHash .\LIRIA_NET_UNIVERSAL_V1_0_BETA_2_1_Setup_x64.exe -Algorithm SHA256
+  Get-FileHash .\LIRIA_NET_UNIVERSAL_V1_0_BETA_2_2_Setup_x64.exe -Algorithm SHA256
   ```
 
 ---
@@ -95,8 +95,8 @@ No necesitas instalar Python, fuentes ni herramientas técnicas. Elige la opció
 
 ## Compatibilidad de Routers
 
-- **Modo Local Windows:** compatible con **cualquier router y operador** sin necesidad de credenciales.
-- **ASKEY RTF8225VW (`rbr4.0`):** lectura autenticada opcional verificada en hardware físico real (escrituras bloqueadas hasta validación física controlada).
+- **Modo Local Windows:** compatible con **cualquier router y operador** sin necesidad de credenciales. Optimización DNS IPv4 de Windows validada físicamente con elevación UAC bajo demanda y restauración estática/DHCP.
+- **ASKEY RTF8225VW (`PE_g1.17_RTF_TEF004_V2.55`):** lectura autenticada y 3 escrituras experimentales verificadas en hardware físico real (*DNS Relay*, *Canal/Ancho Wi-Fi 2.4 GHz* y *DNS Pool DHCP #0 LAN* protegiendo `TEF_IPTV`). Banda Wi-Fi 5 GHz y otros firmwares/modelos permanecen pendientes de validación física independiente.
 - **UPnP IGD / AVM FRITZ!Box (TR-064) / OpenWrt (LuCI):** soporte de lectura validado en laboratorio; pruebas comunitarias bienvenidas.
 
 Consulta el detalle completo en [**`COMPATIBILITY.md`**](COMPATIBILITY.md).
@@ -107,7 +107,7 @@ Consulta el detalle completo en [**`COMPATIBILITY.md`**](COMPATIBILITY.md).
 
 - **100 % Local-First:** tu historial y respaldos se guardan únicamente en `%LOCALAPPDATA%\LiriaNetUniversal`.
 - **Cero telemetría, cero publicidad, sin cuentas obligatorias.**
-- Credenciales opcionales de router únicamente en RAM o, bajo consentimiento explícito, en el Administrador de Credenciales de Windows (`LiriaNetUniversal.RouterAuth`).
+- Credenciales opcionales de router únicamente en RAM o, bajo consentimiento explícito, en el Administrador de Credenciales de Windows (`LiriaNetUniversal.RouterAuth`) mediante backend nativo Win32 `advapi32.dll`.
 
 Lee nuestra política completa en [**`PRIVACY.md`**](PRIVACY.md) y [**`SECURITY.md`**](SECURITY.md).
 

@@ -1,4 +1,4 @@
-LIRIA NET UNIVERSAL V1.0.0-BETA.2.1 (CHAMPAGNE SIGNATURE EDITION) — THIRD-PARTY NOTICES
+LIRIA NET UNIVERSAL V1.0.0-BETA.2.2 (CHAMPAGNE SIGNATURE EDITION) — THIRD-PARTY NOTICES
 =======================================================================================
 
 LIRIA NET Universal integrates open-source libraries and free typography.

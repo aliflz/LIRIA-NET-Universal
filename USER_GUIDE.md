@@ -1,4 +1,4 @@
-# Guía de Usuario — LIRIA NET Universal V1.0 (Beta 2.1)
+# Guía de Usuario — LIRIA NET Universal V1.0 (Beta 2.2)
 ## Champagne Signature Edition
 
 Bienvenido a **LIRIA NET Universal**, una aplicación gratuita para Windows diseñada para ayudarte a entender, diagnosticar y cuidar tu conexión a Internet con total claridad y seguridad.
@@ -13,7 +13,7 @@ Es un centro de diagnóstico y conectividad inteligente que funciona con **cualq
 - **Portable (`Portable_x64.zip`):** descomprime en una carpeta y ejecuta `LiriaNetUniversal.exe`.
 - **Desinstalación:** desde *Configuración de Windows → Aplicaciones instaladas → LIRIA NET Universal → Desinstalar*.
 
-> **Nota sobre Windows SmartScreen:** La versión Beta 2.1 todavía es un candidato pre-release **sin firma digital Authenticode**. Windows puede mostrar un aviso de *"Editor desconocido"*. Puedes verificar la integridad del archivo descargado comparando su código `SHA-256` con `SHA256SUMS.txt` (en PowerShell: `Get-FileHash <archivo> -Algorithm SHA256`).
+> **Nota sobre Windows SmartScreen:** La versión Beta 2.2 todavía es un candidato pre-release **sin firma digital Authenticode**. Windows puede mostrar un aviso de *"Editor desconocido"*. Puedes verificar la integridad del archivo descargado comparando su código `SHA-256` con `SHA256SUMS.txt` (en PowerShell: `Get-FileHash <archivo> -Algorithm SHA256`).
 
 ## 3. Cómo usar Inicio y los Perfiles Inteligentes
 En **Inicio**, elige cómo usas tu conexión:
@@ -29,12 +29,14 @@ Pulsa **«Analizar y Optimizar»**. Si tu conexión ya funciona en condiciones �
 - **Modo Administrador:** se activa desde la sección **Administrador** o desde el interruptor ubicado encima de tu perfil en la barra lateral. Te permite gestionar planes de optimización firmados, reglas de automatización y respaldos en **LIRIA Recovery Center**.
 
 ## 5. Qué puede modificar y qué NO modifica nunca
-- **En Beta 2.1:** los planes DNS firmados operan en **simulación verificada** con respaldo transaccional hasta completar la validación de escritura UAC en Windows limpio; las escrituras sobre routers permanecen bloqueadas por seguridad.
-- **Nunca se modifica automáticamente:** configuración WAN del operador, VLAN, GPON, VoIP, IPTV, firewall global, firmware, restablecimiento de fábrica, ni tu nombre o contraseña Wi-Fi.
+- **En Beta 2.2 (validado físicamente con respaldo previo y restauración verificada):**
+  - **DNS IPv4 en Windows:** optimización con elevación UAC bajo demanda, preservando IPv6 y el resto de adaptadores.
+  - **Router ASKEY `RTF8225VW` (`PE_g1.17_RTF_TEF004_V2.55`, opcional con sesión + Modo Administrador + confirmación):** DNS Relay, Canal/Ancho Wi-Fi **2.4 GHz** (5 GHz permanece pendiente de validación física) y DNS del **Pool DHCP #0 LAN** (protegiendo `TEF_IPTV`, rango IP y puerta de enlace).
+- **Nunca se modifica automáticamente:** configuración WAN del operador, VLAN, GPON, VoIP, IPTV (`TEF_IPTV`), ACS/TR-069, firewall global, firmware, restablecimiento de fábrica, ni tu nombre o contraseña Wi-Fi.
 - **Honestidad técnica:** LIRIA NET no promete aumentar los Mbps contratados, eliminar CG-NAT del operador ni garantizar menor ping en servidores externos de juegos.
 
 ## 6. Respaldos y Restauración (*LIRIA Recovery Center*)
-Antes de cualquier operación compatible, LIRIA NET guarda tu configuración exacta en disco (SQLite + archivo JSON atómico). Puedes ver y restaurar tus copias en cualquier momento desde **Administrador → Respaldo** o **Avanzado → Optimización**.
+Antes de ejecutar cualquiera de las cuatro familias de escritura compatibles, LIRIA NET persiste automáticamente tu configuración exacta en disco (`liria_universal.db` en SQLite WAL + espejo JSON atómico `recovery_journal.json`). Puedes consultar el estado de tus respaldos y restaurar los valores originales desde **Administrador → Respaldo** o **Avanzado → Optimización**. *(En Beta 2.2 los respaldos son automáticos por operación; no incluye respaldo/exportación manual de configuración completa del router — usa el panel oficial del router para respaldos completos y **Ajustes → Privacidad → Exportar diagnóstico sanitizado** para compartir diagnósticos).*
 
 ## 7. ¿Por qué algunos routers muestran menos datos?
 Cada fabricante y operador expone capacidades diferentes. Si tu router no anuncia UPnP ni dispone de adaptador verificado, LIRIA NET sigue funcionando al 100 % en **Modo Local Windows** y te ofrece abrir el panel oficial de tu router en tu navegador cuando lo necesites.

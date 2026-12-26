@@ -1,4 +1,4 @@
-# PRIVACY.md — Política de Privacidad (LIRIA NET Universal V1.0.0-beta.2.1)
+# PRIVACY.md — Política de Privacidad (LIRIA NET Universal V1.0.0-beta.2.2)
 
 ## 1. Compromisos de Privacidad
 - **Local-First:** todo diagnóstico, historial de velocidad y punto de recuperación se guarda exclusivamente en su equipo (`%LOCALAPPDATA%\LiriaNetUniversal`).
@@ -7,7 +7,7 @@
 
 ## 2. Manejo de Credenciales y Secretos
 - Por defecto, las credenciales opcionales del router viven únicamente en memoria RAM durante la sesión activa.
-- Solo si el usuario activa explícitamente *"Recordar credenciales"* se almacenan en el **Administrador de Credenciales de Windows** bajo el espacio aislado `LiriaNetUniversal.RouterAuth`.
+- Solo si el usuario activa explícitamente *"Recordar credenciales"* se almacenan en el **Administrador de Credenciales de Windows** mediante el backend nativo Win32 (`advapi32.dll`) bajo el espacio aislado `LiriaNetUniversal.RouterAuth`.
 - Ninguna contraseña, cookie ni `SessionID` se escribe jamás en `config.json`, `liria_universal.db`, logs, consola ni exportaciones sanitizadas (`SecretRedactor`).
 
 ## 3. Conexiones Externas Realizadas Bajo Demanda

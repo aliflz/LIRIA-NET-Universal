@@ -11,15 +11,15 @@
 
 <p align="center">
   <strong>Simplicity outside. Engineering inside.</strong><br/>
-  <code>v1.0.0-beta.2.1</code> · Community Beta (Pre-release) · Windows 10 / 11 (x64) · Freeware · Zero Telemetry
+  <code>v1.0.0-beta.2.2</code> · Community Pre-Release (Experimental Administration) · Windows 10 / 11 (x64) · Freeware · Zero Telemetry
 </p>
 
 <p align="center">
-  <a href="https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.1/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_1_Setup_x64.exe"><strong>⬇ Download Windows Installer (.exe)</strong></a>
+  <a href="https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.2/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_2_Setup_x64.exe"><strong>⬇ Download Windows Installer (.exe)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.1/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_1_Portable_x64.zip"><strong>⬇ Download Windows Portable (.zip)</strong></a>
+  <a href="https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.2/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_2_Portable_x64.zip"><strong>⬇ Download Windows Portable (.zip)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/aliflz/LIRIA-NET-Universal/releases/tag/v1.0.0-beta.2.1">Release Notes</a>
+  <a href="https://github.com/aliflz/LIRIA-NET-Universal/releases/tag/v1.0.0-beta.2.2">Release Notes</a>
   &nbsp;·&nbsp;
   <a href="README.md">Versión en Español</a>
 </p>
@@ -36,20 +36,20 @@ It works across routers and ISPs using native Windows networking APIs, standard 
 - **Champagne Signature UI + 6 Visual Themes:** *Champagne*, *Obsidian*, *Porcelain*, *Midnight*, *Amethyst*, and *Jade*, powered by GPU-accelerated **Ambient Motion V2.0** (`Cinematic`, `Balanced`, `Performance`, `Reduced Motion`) and bundled **Manrope** typography.
 - **Native Windows x64 Network Engine (Zero Router Login Required):** interfaces, routing tables, ARP/NDP neighbors, native Wi-Fi diagnostics (band, channel, DFS, RSSI), multi-layer latency (local/external ICMP, jitter, packet loss, TCP, UDP/53 DNS benchmark, TLS, HTTP), Path MTU Discovery, and Bufferbloat assessment.
 - **Intelligent SpeedTest & Gaming Intelligence:** real multi-server discovery, manual/auto server picker, favorites, A/B history comparator, dynamic `100–10000 Mbps` gauge, and 16-title gaming stability insights.
-- **4-Layer Protected & Administrator Architecture:** always starts in **Protected Mode**; separates LIRIA Admin Mode, on-demand Windows UAC elevation, router authentication, and single-use write authorizations.
-- **LIRIA Recovery Center:** transactional backups (SQLite WAL + atomic JSON mirror) with external-conflict detection and offline restoration.
+- **4-Layer Protected & Administrator Architecture + Validated Live Writes (Beta 2.2):** always starts in **Protected Mode**; separates LIRIA Admin Mode, on-demand Windows UAC elevation, router authentication, and single-use write authorizations. Physically validated live Windows IPv4 DNS optimization plus 3 experimental `ASKEY RTF8225VW` router writes (*DNS Relay*, *2.4 GHz Wi-Fi Channel/Bandwidth* [5 GHz pending independent physical validation], and *DHCP Pool #0 LAN DNS* while preserving `TEF_IPTV`).
+- **LIRIA Recovery Center & Native Win32 Credential Vault:** persistent transactional backups (SQLite WAL + atomic JSON mirror) written before every change, offline restoration, and native Win32 `advapi32.dll` Windows Credential Manager integration.
 
 👉 View all **10 real sanitized screenshots & 6 animated GIF demos** in [**`GALLERY.md`**](GALLERY.md).
 
 ## Download & Installation
 No Python or developer tools are needed:
-- **Windows Installer:** [`LIRIA_NET_UNIVERSAL_V1_0_BETA_2_1_Setup_x64.exe`](https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.1/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_1_Setup_x64.exe)
-- **Windows Portable:** [`LIRIA_NET_UNIVERSAL_V1_0_BETA_2_1_Portable_x64.zip`](https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.1/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_1_Portable_x64.zip)
+- **Windows Installer:** [`LIRIA_NET_UNIVERSAL_V1_0_BETA_2_2_Setup_x64.exe`](https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.2/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_2_Setup_x64.exe)
+- **Windows Portable:** [`LIRIA_NET_UNIVERSAL_V1_0_BETA_2_2_Portable_x64.zip`](https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.2/LIRIA_NET_UNIVERSAL_V1_0_BETA_2_2_Portable_x64.zip)
 
 ### Digital Signature & SmartScreen Notice
-This first **Community Beta** is distributed **without a commercial Authenticode certificate**, so Windows SmartScreen may display an *"Unknown Publisher"* prompt. We never recommend disabling Windows Defender or SmartScreen. Always verify download integrity against [`SHA256SUMS.txt`](https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.1/SHA256SUMS.txt):
+This **Community Beta (Pre-release)** is distributed **without a commercial Authenticode certificate**, so Windows SmartScreen may display an *"Unknown Publisher"* prompt. We never recommend disabling Windows Defender or SmartScreen. Always verify download integrity against [`SHA256SUMS.txt`](https://github.com/aliflz/LIRIA-NET-Universal/releases/download/v1.0.0-beta.2.2/SHA256SUMS.txt):
 ```powershell
-Get-FileHash .\LIRIA_NET_UNIVERSAL_V1_0_BETA_2_1_Setup_x64.exe -Algorithm SHA256
+Get-FileHash .\LIRIA_NET_UNIVERSAL_V1_0_BETA_2_2_Setup_x64.exe -Algorithm SHA256
 ```
 
 ## Privacy, Compatibility & Community Feedback

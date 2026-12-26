@@ -1,4 +1,4 @@
-# SECURITY.md — Política y Arquitectura de Seguridad (LIRIA NET Universal V1.0.0-beta.2.1)
+# SECURITY.md — Política y Arquitectura de Seguridad (LIRIA NET Universal V1.0.0-beta.2.2)
 
 ## 1. Modelo de Autorización en 4 Capas Independientes
 LIRIA NET Universal implementa una única fuente de verdad en el backend (`AdminAuthorityController`) y nunca confía en el estado visual de QML como mecanismo de seguridad:
@@ -14,7 +14,7 @@ LIRIA NET nunca modifica automáticamente:
 - Firewall de Windows, Windows Defender, IPv6, Winsock, adaptadores VPN o claves genéricas del Registro.
 
 ## 3. Estado de Firma Digital Authenticode
-- Los binarios de `1.0.0-beta.2.1` actualmente generados son **candidatos sin firma digital Authenticode** mientras se decide la adquisición de un certificado de confianza pública.
+- Los binarios de `1.0.0-beta.2.2` actualmente generados son **candidatos sin firma digital Authenticode** mientras se decide la adquisición de un certificado de confianza pública.
 - Los manifiestos `SHA256SUMS.txt` verifican la **integridad del archivo descargado**, pero no sustituyen una firma Authenticode ni eliminan avisos de reputación de Windows SmartScreen.
 - Nunca recomendamos desactivar Windows Defender ni SmartScreen para instalar el software.
 
