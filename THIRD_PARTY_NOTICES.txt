@@ -1,0 +1,33 @@
+LIRIA NET UNIVERSAL V1.0.0-BETA.2.1 (CHAMPAGNE SIGNATURE EDITION) — THIRD-PARTY NOTICES
+=======================================================================================
+
+LIRIA NET Universal integrates open-source libraries and free typography.
+Their licenses and redistribution obligations are listed below:
+
+1. PySide6 / Qt for Python (Qt 6)
+   License: LGPLv3 / GPLv3
+   Compliance: Distributed dynamically linked in PyInstaller `onedir` mode so
+   users may replace Qt shared libraries per LGPLv3 requirements. Official
+   source code is available at:
+   https://download.qt.io/official_releases/QtForPython/
+
+2. Manrope Variable Font
+   License: SIL Open Font License 1.1 (full license in assets/fonts/OFL_MANROPE.txt)
+
+3. psutil (BSD-3-Clause) — System & network interface monitoring
+4. httpx / httpcore / anyio / h11 (BSD-3-Clause / MIT) — HTTP/HTTPS client
+5. async-upnp-client / aiohttp (Apache-2.0) — SSDP & UPnP IGD v1/v2 discovery
+6. defusedxml (PSF-2.0) — XXE-safe XML parsing
+7. beautifulsoup4 / soupsieve (MIT) — Passive HTML metadata inspection
+8. dnspython (ISC) — Real UDP/53 DNS queries & benchmarking
+9. pydantic / pydantic-core (MIT) — Typed schema validation
+10. keyring / pywin32-ctypes (MIT / BSD-3-Clause) — Windows Credential Manager
+11. certifi (MPL-2.0) — Mozilla CA root bundle
+12. darkdetect (BSD-3-Clause) — OS theme detection
+13. speedtest-cli (Apache-2.0) — Optional multi-server speed test provider
+
+IMPORTANT NOTICE REGARDING THIRD-PARTY SERVICES & OOKLA CLI:
+- The official proprietary Ookla Speedtest CLI binary is NOT bundled because
+  its EULA restricts third-party redistribution.
+- An Apache-2.0 library license governs the library code itself and does not
+  replace the Terms of Service of external third-party measurement endpoints.

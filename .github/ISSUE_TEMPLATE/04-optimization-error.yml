@@ -1,0 +1,40 @@
+name: Error de optimización o Recovery Center
+description: Reporta un fallo en planes DNS, perfiles inteligentes, UAC o restauración en Recovery Center.
+labels: ["optimization", "recovery", "community-beta"]
+body:
+  - type: markdown
+    attributes:
+      value: "**PRIVACIDAD:** No adjuntes respaldos completos sin revisar ni direcciones privadas identificables."
+  - type: input
+    id: app_version
+    attributes:
+      label: Versión de LIRIA NET
+      placeholder: "1.0.0-beta.2.1"
+    validations:
+      required: true
+  - type: input
+    id: windows_version
+    attributes:
+      label: Versión de Windows
+    validations:
+      required: true
+  - type: input
+    id: operation
+    attributes:
+      label: Operación o perfil probado
+      placeholder: "Ej. Perfil Gaming / Plan DNS IPv4 / Restauración DHCP"
+    validations:
+      required: true
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: Resultado esperado, resultado obtenido y estado mostrado en Recovery Center
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy_confirm
+    attributes:
+      label: Confirmación de privacidad
+      options:
+        - label: Confirmo que eliminé datos privados antes de enviar este reporte.
+          required: true

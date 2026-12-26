@@ -1,0 +1,17 @@
+name: Sugerencia / Mejora
+description: Propón nuevas funciones, mejoras de interfaz o soporte para un modelo de router.
+labels: ["enhancement", "community-beta"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Área de la sugerencia
+      placeholder: "Ej. Diagnóstico / Nuevo adaptador de router / Experiencia visual"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Describe tu idea y el beneficio esperado
+    validations:
+      required: true

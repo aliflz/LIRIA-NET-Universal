@@ -1,0 +1,39 @@
+name: Error de autenticación en router
+description: Reporta un problema al iniciar sesión opcionalmente en un router compatible.
+labels: ["auth", "community-beta"]
+body:
+  - type: markdown
+    attributes:
+      value: "**ADVERTENCIA DE SEGURIDAD:** Jamás pegues tu contraseña, cookies, SessionID ni capturas con credenciales visibles."
+  - type: input
+    id: app_version
+    attributes:
+      label: Versión de LIRIA NET
+      placeholder: "1.0.0-beta.2.1"
+    validations:
+      required: true
+  - type: input
+    id: windows_version
+    attributes:
+      label: Versión de Windows
+    validations:
+      required: true
+  - type: input
+    id: router_model
+    attributes:
+      label: Fabricante, modelo y firmware del router
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Resultado esperado vs mensaje obtenido en LIRIA NET
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy_confirm
+    attributes:
+      label: Confirmación de privacidad
+      options:
+        - label: Confirmo que no incluí contraseñas, cookies ni tokens de sesión.
+          required: true

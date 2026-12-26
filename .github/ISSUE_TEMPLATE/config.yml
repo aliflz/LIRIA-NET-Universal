@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Guía de Compatibilidad de Routers
+    url: https://github.com/aliflz/LIRIA-NET-Universal/blob/main/COMPATIBILITY.md
+    about: Revisa qué routers y funciones han sido verificados físicamente o en laboratorio.
+  - name: Política de Privacidad y Seguridad
+    url: https://github.com/aliflz/LIRIA-NET-Universal/blob/main/PRIVACY.md
+    about: Recuerda nunca compartir contraseñas, cookies, IPs privadas identificables ni respaldos completos.

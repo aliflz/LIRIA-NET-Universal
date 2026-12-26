@@ -1,0 +1,48 @@
+name: Router incompatible o reporte de compatibilidad
+description: Ayúdanos a ampliar la matriz de compatibilidad reportando el comportamiento de tu router.
+labels: ["router-compatibility", "community-beta"]
+body:
+  - type: markdown
+    attributes:
+      value: "**PRIVACIDAD OBLIGATORIA:** No incluyas contraseñas, cookies, números de serie, MAC reales ni IPs WAN públicas."
+  - type: input
+    id: app_version
+    attributes:
+      label: Versión de LIRIA NET
+      placeholder: "1.0.0-beta.2.1"
+    validations:
+      required: true
+  - type: input
+    id: windows_version
+    attributes:
+      label: Versión de Windows
+      placeholder: "Windows 11 x64"
+    validations:
+      required: true
+  - type: input
+    id: vendor
+    attributes:
+      label: Fabricante del router
+      placeholder: "Ej. Huawei / ZTE / TP-Link / ASUS / AVM FRITZ!Box / OpenWrt"
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Modelo y versión de firmware
+      placeholder: "Ej. Archer AX55 v1.0 — Firmware 1.3.x"
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: ¿Qué funcionó y qué no? (Modo Local Windows, UPnP, TR-064, HTTPS Probe, etc.)
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy_confirm
+    attributes:
+      label: Confirmación de privacidad
+      options:
+        - label: Confirmo que este reporte no contiene credenciales, MACs ni datos privados de mi red.
+          required: true

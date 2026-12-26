@@ -1,0 +1,52 @@
+name: Error general / Bug Report
+description: Reporta un fallo general en LIRIA NET Universal (Community Beta).
+labels: ["bug", "community-beta"]
+body:
+  - type: markdown
+    attributes:
+      value: "**PRIVACIDAD OBLIGATORIA:** Nunca compartas contraseñas, cookies, SessionID, direcciones IP privadas identificables, direcciones MAC reales ni respaldos completos del router."
+  - type: input
+    id: app_version
+    attributes:
+      label: Versión de LIRIA NET
+      placeholder: "1.0.0-beta.2.1"
+    validations:
+      required: true
+  - type: input
+    id: windows_version
+    attributes:
+      label: Versión de Windows
+      placeholder: "Windows 11 24H2 x64"
+    validations:
+      required: true
+  - type: input
+    id: router_info
+    attributes:
+      label: Fabricante, modelo y firmware del router (opcional)
+      placeholder: "Ej. ASKEY RTF8225VW / TP-Link Archer AX55 / Desconocido"
+  - type: input
+    id: feature
+    attributes:
+      label: Función probada
+      placeholder: "Ej. SpeedTest / Mi Red / Modo Administrador"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Resultado obtenido y pasos para reproducir
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy_confirm
+    attributes:
+      label: Confirmación de privacidad
+      options:
+        - label: Confirmo que eliminé contraseñas, cookies, IPs personales y datos privados de este reporte.
+          required: true
